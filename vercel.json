@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/bio/:slug([a-z0-9-]+)",
+      "destination": "/api/k?slug=:slug&mode=bio"
+    },
+    {
       "source": "/:slug([a-z0-9-]+)",
       "destination": "/api/k?slug=:slug"
     }
